@@ -1,7 +1,7 @@
  
 
 <p align="center">
-  <img src="divider_top.png" width="80%" alt="Gothic divider">
+  <img src="divider_top.png" width="80%" alt="Gothic divider"> 
 </p>
 
 <p align="center">
