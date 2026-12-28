@@ -188,7 +188,7 @@
           data-testid="lang-progress"
           x="231.68999999999997"
           y="0"
-          width="18.31"
+          width="18.33"
           height="8"
           fill="#3178c6"
         />
@@ -227,14 +227,14 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 10.62%
+        CSS 10.61%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 7.32%
+        TypeScript 7.33%
       </text>
     </g>
   </g></g>
